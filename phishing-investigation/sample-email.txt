@@ -1,0 +1,29 @@
+=== KASUS 1: Slip Gaji (Phishing / True Positive) ===
+Return-Path: <bounces-8412@mailer[.]layanan-kirim[.]net>
+Authentication-Results: mx.kantor-kita.example;
+        spf=pass smtp.mailfrom=mailer[.]layanan-kirim[.]net;
+        dkim=pass header.d=mailer[.]layanan-kirim[.]net;
+        dmarc=fail header.from=portal-hr[.]co[.]id
+From: "Tim HRD" <info@portal-hr[.]co[.]id>
+Reply-To: <konfirmasi-gaji@inbox-cepat[.]org>
+To: <karyawan@kantor-kita.example>
+Subject: Pembaruan Slip Gaji Desember 2026
+Date: Tue, 29 Dec 2026 14:15:08 +0700
+
+Rekap slip gaji Desember 2026 sudah tersedia. Unduh dan konfirmasi data rekening Anda melalui tautan berikut:
+hxxps://portal-hr[.]co[.]id[.]unduh-dokumen[.]org/slip-desember
+
+=== KASUS 2: Jadwal Pemeliharaan (Sah / False Positive) ===
+Return-Path: <bounce-209@news[.]vendor-cloud[.]co[.]id>
+Authentication-Results: mx.kantor-kita.example;
+        spf=pass smtp.mailfrom=news[.]vendor-cloud[.]co[.]id;
+        dkim=pass header.d=vendor-cloud[.]co[.]id;
+        dmarc=pass header.from=vendor-cloud[.]co[.]id
+From: "Tim Tagihan Vendor Cloud" <billing@vendor-cloud[.]co[.]id>
+Reply-To: <billing@vendor-cloud[.]co[.]id>
+To: <keuangan@kantor-kita.example>
+Subject: Pemberitahuan Jadwal Pemeliharaan Server
+Date: Tue, 29 Dec 2026 15:00:12 +0700
+
+Pemeliharaan rutin dijadwalkan pada Minggu pukul 01.00 WIB. Pantau status layanan melalui halaman berikut:
+hxxps://status[.]vendor-cloud[.]co[.]id/jadwal-desember
