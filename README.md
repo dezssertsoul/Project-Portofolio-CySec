@@ -1,4 +1,4 @@
-# Project Portofolio Cyber Secsurity
+# Project Portofolio Cyber Security
 
 Halo! Repositori ini adalah catatan perjalanan belajarku di bidang keamanan siber dari nol, dengan fokus ke alur kerja harian **SOC Analyst Tier 1**.
 
