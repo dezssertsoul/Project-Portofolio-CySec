@@ -1,22 +1,39 @@
-# Project Portofolio Cyber Security
+# AI & Cyber Security Portfolio
 
-Halo! Repositori ini adalah catatan perjalanan belajarku di bidang keamanan siber dari nol, dengan fokus ke alur kerja harian **SOC Analyst Tier 1**.
+Halo! Repositori ini berisi dokumentasi proyek portofolioku di irisan **Cybersecurity (SOC)**, **Artificial Intelligence (NLP/ML)**, dan **Data Privacy / Automation**.
 
-Setiap folder di sini berisi latihan yang benar-benar aku bedah sendiri, mulai dari membaca bukti mentah, menentukan apakah suatu kejadian berbahaya atau aman, sampai menulis ringkasan dan langkah penanganannya. Semua sampel yang dipakai di sini adalah data simulasi atau indikator yang sudah di-*defang* supaya aman dibuka publik.
+Berangkat dari pengalaman mengelola data sensitif dalam skala besar serta pengembangan sistem berbasis **NLP, REST API (FastAPI), dan Streamlit**[cite: 1], fokus proyek di sini adalah membangun alat bantu keamanan siber dan privasi data yang praktis dan siap pakai.
 
-## Daftar Proyek
+---
 
-| No | Proyek | Yang Dipelajari | Status |
+## 📂 Daftar Proyek Utama
+
+| No | Proyek | Deskripsi & Tech Stack | Status |
 | :--- | :--- | :--- | :--- |
-| 1 | [Investigasi Email Phishing](./phishing-investigation) | Membaca header email (`SPF`, `DKIM`, `DMARC`), mengecek `Reply-To`, membaca domain utama tautan, dan melakukan *defanging* IoC | Selesai |
-| 2 | Analisis Log Brute Force SSH | Membaca `/var/log/auth.log`, menghitung percobaan login gagal per IP, menyusun *timeline*, dan menentukan status insiden | Berikutnya |
-| 3 | Analisis Lalu Lintas Jaringan (Wireshark) | Menyaring paket `.pcap` (`dns`, `http`), mencari pola komunikasi janggal, dan mencatat IoC | Rencana |
-| 4 | Home Lab Deteksi Serangan (Wazuh) | Mengirim log dari *endpoint* ke SIEM, membaca alert, dan membedakan *false positive* | Rencana |
+| 1 | **NLP-Powered Phishing & Log Anomaly Detector** | Sistem klasifikasi email/pesan *phishing* dan anomali log berbasis **Scikit-Learn (TF-IDF)** yang dikemas sebagai **REST API (FastAPI)** dan antarmuka **Streamlit** untuk mempercepat triase awal (*alert triage*). | Sedang Dikerjakan |
+| 2 | **PII Data Masking & Audit API** | Layanan **FastAPI** untuk mendeteksi dan menyamarkan data sensitif (NIK, email, nomor telepon, rekening) pada teks bebas atau CSV sebelum dikirim ke pihak ketiga/LLM, lengkap dengan *audit log*. | Rencana |
+| 3 | **Automated Financial Reconciliation & Anomaly Checker** | Aplikasi **Streamlit** berbasis Python untuk otomatisasi rekonsiliasi transaksi (menggantikan proses manual Excel) sekaligus mendeteksi anomali seperti nominal tidak wajar atau duplikasi data[cite: 1]. | Rencana |
+| 4 | **Network Diagnostics & Threat Triage Dashboard** | Dashboard interaktif (**Streamlit + FastAPI**) yang membungkus perintah diagnostik jaringan (`ping`, `nslookup`/`dig`, `tracert`, `netstat`) menjadi ringkasan visual status konektivitas dan *port* aktif[cite: 8]. | Rencana |
 
-## Cara Aku Menulis Tiap Proyek
+---
 
-Supaya gampang diikuti (baik buat diriku sendiri saat mengulang materi maupun buat yang mampir membaca), tiap folder proyek memakai pola yang sama:
+## 🧪 Arsip Latihan Dasar SOC Tier 1
 
-- Ringkasan singkat dan keputusan akhir (*true positive* atau *false positive*)
-- Bukti teknis dan sampel data yang sudah aman / di-*defang*
-- Langkah penanganan yang masuk akal untuk kasus tersebut
+Sebagai fondasi analisis insiden manual, berikut beberapa studi kasus dasar yang sudah aku kerjakan:
+
+* **[Investigasi Email Phishing](./phishing-investigation)** — Membaca header email (`SPF`, `DKIM`, `DMARC`), mengecek `Reply-To`, domain utama tautan, dan *defanging* IoC[cite: 3].
+* **[Analisis Log Brute Force SSH](./ssh-brute-force-analysis)** — Membaca `/var/log/auth.log`, menghitung percobaan login gagal per IP, menyusun *timeline*, dan menentukan status insiden[cite: 3].
+
+---
+
+## 🛠️ Tech Stack & Keahlian Utama
+
+* **Bahasa & ML/NLP:** Python, Scikit-Learn, TensorFlow/Keras, TF-IDF, Data Preprocessing[cite: 1].
+* **Backend & Web App:** FastAPI, Flask, Streamlit, OpenAPI/Swagger[cite: 1].
+* **Data & Operasional:** Advanced Excel (Pivot Tables, VLOOKUP/XLOOKUP), Data Verification, Local Data Masking[cite: 1].
+* **Jaringan & Keamanan:** Analisis Header Email, Analisis Log Linux, Perintah Jaringan Dasar (`ipconfig`/`ip addr`, `ping`, `tracert`/`traceroute`, `nslookup`/`dig`, `netstat`, `nmap`)[cite: 3, 8].
+
+---
+
+## 📌 Catatan Keamanan Data
+Seluruh sampel email, log, transaksi keuangan, dan data pribadi (PII) yang digunakan dalam repositori ini adalah **data simulasi** atau indikator yang sudah di-*defang* sehingga aman untuk dipublikasikan[cite: 3].
